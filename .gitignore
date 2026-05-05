@@ -1,0 +1,33 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# Dependencias o paquetes temporales
+node_modules/
+vendor/
+
+# Archivos temporales y logs
+*.log
+*.tmp
+*.bak
+*.swp
+logs/
+tmp/
+cache/
+
+# Respaldos locales de base de datos o archivos sensibles
+*.sql.bak
+*.dump
+.env
+.env.*
+!.env.example
+
+# Archivos de credenciales reales
+config/app.local.php
+config/production.php
+credentials.php
+secrets.php
